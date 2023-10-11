@@ -1,4 +1,4 @@
-Remoter is essentially a fancy UI for PAExec. Getting PAExec to work can be tricky. The following seem to be the most important settings to check on the target PC:
+Remoter is essentially a fancy UI over [PAExec](https://www.poweradmin.com/paexec/). Getting PAExec to work can be tricky. The following seem to be the most important settings to check on the target PC:
 
 * Enable access to the Admin shares. Via regedit, set:
  
