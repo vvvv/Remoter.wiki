@@ -5,6 +5,4 @@ Remoter is essentially a fancy UI over [PAExec](https://www.poweradmin.com/paexe
  
 `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\system\LocalAccountTokenFilterPolicy` to 1 (DWORD32). Requires a restart to take effect!
 
-* Turn on `File and Printer Sharing`
-* Check if `Remote Procedure Call (RPC)` is running (Services App).
-* If executing commands remotely works, but is very slow (it should be instant!), try with all firewalls disabled
+* If executing commands remotely works, but is very slow (it should be instant!), run this from an admin powershell: Enable-NetFirewallRule -DisplayGroup "Remote Service Management"
